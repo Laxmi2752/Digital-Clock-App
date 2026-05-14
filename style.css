@@ -1,0 +1,83 @@
+body {
+    
+    margin: 0;
+    padding: 0;
+
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: Arial;
+
+    background: linear-gradient(
+        135deg,
+        #141e30,
+        #243b55
+    );
+
+    animation: bgAnimation 5s infinite alternate;
+}
+
+/* Background Animation */
+@keyframes bgAnimation {
+
+    0% {
+        background: linear-gradient(
+            135deg,
+            #141e30,
+            #243b55
+        );
+    }
+
+    100% {
+        background: linear-gradient(
+            135deg,
+            #42275a,
+            #734b6d
+        );
+    }
+}
+
+.clock-container {
+
+    width: 450px;
+
+    padding: 40px;
+
+    text-align: center;
+
+    border-radius: 20px;
+
+    background: rgba(255,255,255,0.1);
+
+    backdrop-filter: blur(10px);
+
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+
+    color: white;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+#clock {
+
+    font-size: 60px;
+
+    letter-spacing: 5px;
+
+    color: cyan;
+
+    text-shadow:
+        0 0 10px cyan,
+        0 0 20px cyan,
+        0 0 40px cyan;
+}
+
+#date {
+    margin-top: 20px;
+    font-size: 25px;
+}
